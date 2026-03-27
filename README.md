@@ -12,17 +12,17 @@ A simple, low-poly 3D model of a car, created and rendered entirely in Blender. 
 * **Rigging / Animation:** Static model (Not rigged)
 * **Materials:** Basic solid colors (No external image textures required)
 
-## 📁 Repository Contents
+## Repository Contents
 
 * **`car_model.blend`**: The main Blender project file containing the geometry, basic color materials, and lighting/render setup.
 
-## 🚀 How to Use
+##  How to Use
 
 1. Clone this repository or download the ZIP file.
 2. Ensure you have [Blender 4.4.3](https://www.blender.org/download/) or newer installed.
 3. Open the `.blend` file.
 4. Press `F12` to render the scene using the pre-configured Cycles setup.
 
-## 📜 License
+##  License
 
 Free to use for personal and educational projects.
